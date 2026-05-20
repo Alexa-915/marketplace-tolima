@@ -193,7 +193,7 @@ export default function CarritoPage() {
                       icon={<MessageCircle className="w-5 h-5" />}
                       onClick={handleGoToCheckout}
                     >
-                      Ir al checkout
+                      Ir a pagar
                     </Button>
                     <Link href="/" className="block">
                       <Button variant="outline" size="md" className="w-full">
